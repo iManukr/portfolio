@@ -329,6 +329,19 @@ footer{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;font:1
       </article>
     </div>
 
+      <article class="case">
+        <div class="case-top">
+          <h4>Loan Officer Assistant</h4>
+          <div class="stat">66.7%<small>labeled sample match</small></div>
+        </div>
+        <dl>
+          <dt>Problem</dt><dd>Loan officers need a clearer view of mobile-money cash flow and applicant follow-ups while keeping credit decisions under human control.</dd>
+          <dt>Built</dt><dd>A local-first Python assistant with rules-based transaction classification, explainable applicant signals, a FastAPI staff dashboard, and a customer progress demo. Privacy masking and prompt-injection checks guard the optional Groq chat path; approved calendar changes and email drafts require confirmation, and drafts stay local.</dd>
+          <dt>Result</dt><dd>On the supplied synthetic labels, 40 of 60 cases match (66.7%) after generic person-to-person receipts were treated as ambiguous. The repository documents the label limits and keeps the officer responsible for the final decision.</dd>
+        </dl>
+        <div class="stack"><span>Python</span><span>FastAPI</span><span>Rules &amp; evaluation</span><span>PII masking</span><span>Groq optional</span></div>
+        <a href="https://github.com/iManukr/Loan-officer-assistant">Code and project notes on GitHub &rarr;</a>
+      </article>
     <div class="more" aria-label="More projects">
       <div class="more-row"><h5>PowerCo Churn Analysis</h5><p>BCG X job simulation: tested whether electricity pricing drives churn, with EDA and feature engineering.</p><a href="https://github.com/iManukr/PowerCo-Churn-Analysis">GitHub →</a></div>
       <div class="more-row"><h5>API Customer Extraction</h5><p>Pulls nested JSON from a REST API, flattens it recursively and exports a clean CSV, with unit tests.</p><a href="https://github.com/iManukr/day1-api-extraction">GitHub →</a></div>

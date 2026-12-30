@@ -251,6 +251,27 @@ footer{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;font:1
       </div>
     </article>
 
+    <article class="proof" aria-labelledby="tembo-title">
+      <a class="shot" href="tembo-hotel-dashboard.png" target="_blank" rel="noopener">
+        <img src="tembo-hotel-dashboard.png" width="1405" height="850" alt="Executive Overview dashboard for Tembo Hotel, with booking and revenue KPIs, monthly revenue trend, room-type revenue, payment mix, department share and booking status">
+      </a>
+      <div class="proof-copy">
+        <div class="case-top">
+          <div><span class="eyebrow">SQL &amp; Power BI work sample &middot; Hotel bookings</span><h4 id="tembo-title" style="margin-top:8px">Tembo Hotel Booking Analysis</h4></div>
+          <div class="stat">285<small>clean bookings</small></div>
+        </div>
+        <dl>
+          <dt>Question</dt><dd>Which rooms and months drive revenue, how do guests rate their stays, and where is booking value lost?</dd>
+          <dt>Method</dt><dd>Reviewed a PostgreSQL pipeline that audits and cleans a 286-row booking export, normalizes mixed date and category formats, removes a duplicate, and creates a reporting view. Six SQL query groups and a 25-measure Power BI model cover revenue, demand, guests, staff and booking losses.</dd>
+          <dt>Findings</dt><dd>Suites lead realised revenue at KES 2.66M; Standard rooms lead completed-stay volume with 97 stays. 32 cancellations and no-shows represent KES 1.175M in booked value.</dd>
+          <dt>Limit</dt><dd>Every recorded lost booking is a bank transfer handled by two staff members, so the data cannot separate payment-method effects from staff recording practices. The dashboard's staff rank also needs correction before operational use.</dd>
+          <dt>Credit</dt><dd>Based on the public project by David Mghongo Mwandairo.</dd>
+        </dl>
+        <div class="stack"><span>PostgreSQL</span><span>SQL</span><span>Data cleaning</span><span>Power BI</span><span>DAX</span></div>
+        <a href="47_Analytical_Work_Sample.pdf" download>Download analytical work sample PDF &#8595;</a>
+        <a href="https://github.com/MghongoDev/Tembo-Hotel-Analysis">View source project on GitHub &#8599;</a>
+      </div>
+    </article>
     <div class="cases">
       <article class="case">
         <div class="case-top">
